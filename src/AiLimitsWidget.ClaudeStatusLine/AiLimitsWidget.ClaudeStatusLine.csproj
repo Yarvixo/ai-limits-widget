@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>AiLimitsWidget.ClaudeStatusLine</RootNamespace>
+    <AssemblyName>ai-limits-claude-statusline</AssemblyName>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <Version>0.1.0</Version>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AiLimitsWidget.Core\AiLimitsWidget.Core.csproj" />
+  </ItemGroup>
+
+</Project>
